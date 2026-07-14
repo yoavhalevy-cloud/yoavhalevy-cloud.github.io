@@ -1,37 +1,269 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="he" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StoryTailor</title>
-  <meta name="description" content="StoryTailor — personalized story experiences." />
-  <style>
-    :root { --ink:#1a1a2e; --muted:#6b6b80; --bg:#faf9f7; --accent:#4a4ae0; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    html,body { height:100%; }
-    body {
-      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-      background:var(--bg); color:var(--ink);
-      display:flex; align-items:center; justify-content:center;
-      min-height:100vh; padding:24px; line-height:1.6;
-    }
-    .card { max-width:520px; text-align:center; }
-    .logo { font-size:34px; font-weight:700; letter-spacing:-0.5px; margin-bottom:14px; }
-    .logo span { color:var(--accent); }
-    .tagline { font-size:18px; color:var(--muted); margin-bottom:28px; }
-    .contact { font-size:15px; }
-    .contact a { color:var(--accent); text-decoration:none; }
-    .contact a:hover { text-decoration:underline; }
-    .footer { margin-top:40px; font-size:13px; color:var(--muted); }
-    .footer a { color:var(--muted); }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jõav Halevy · StoryTailor — Creative Concepts & Copywriting</title>
+<meta name="description" content="StoryTailor — יוצר קונספטים וקופירייטר. חייט של סיפורים: מודד, גוזר ותופר קונספט למידות המדויקות של הלקוח." />
+<meta property="og:title" content="Jõav Halevy · StoryTailor" />
+<meta property="og:description" content="Creative Concepts & Copywriting — חייט של סיפורים." />
+<meta property="og:image" content="logo-gradient.jpg" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="logo-gradient.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;900&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#0A0A0A; --paper:#FFFFFF; --slate:#6E6E73; --fog:#F2F2F4;
+    --blue:#5C6EF4; --pink:#E770C2;
+    --grad:linear-gradient(90deg,#5C6EF4 0%,#E770C2 100%);
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Heebo',sans-serif; color:var(--ink); background:var(--paper);
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  body[dir="ltr"]{font-family:'Poppins','Heebo',sans-serif}
+  h1,h2,h3{font-weight:900;line-height:1.15;letter-spacing:-.01em}
+  body[dir="ltr"] h1, body[dir="ltr"] h2, body[dir="ltr"] h3{font-weight:700}
+  section{padding:96px 24px}
+  .wrap{max-width:var(--maxw);margin:0 auto}
+  .eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--slate);margin-bottom:14px;font-weight:700}
+  .lead{color:var(--slate);font-size:18px;max-width:60ch}
+  .ph{color:var(--slate);opacity:.75;font-style:italic}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--fog)}
+  .nav-in{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;gap:16px}
+  .wordmark{font-family:'Poppins',sans-serif;font-weight:500;letter-spacing:.18em;font-size:15px;white-space:nowrap;color:var(--ink);text-decoration:none}
+  .wordmark b{font-weight:700}
+  .nav-links{display:flex;align-items:center;gap:26px}
+  .nav-links a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:400;opacity:.8;transition:opacity .2s}
+  .nav-links a:hover{opacity:1}
+  .lang{border:1px solid var(--ink);background:none;color:var(--ink);font-family:'Poppins',sans-serif;font-size:12px;letter-spacing:.12em;padding:7px 12px;border-radius:999px;cursor:pointer;transition:all .2s}
+  .lang:hover{background:var(--ink);color:var(--paper)}
+  .menu-btn{display:none;background:none;border:0;font-size:24px;cursor:pointer;color:var(--ink)}
+
+  /* hero — THE single gradient moment */
+  .hero{background:var(--grad);padding:84px 24px 92px;text-align:center;color:#fff}
+  .hero img{width:min(360px,72vw);height:auto;border-radius:22px;box-shadow:0 24px 60px rgba(10,10,10,.28);display:block;margin:0 auto 34px}
+  .hero .pos{font-size:clamp(22px,3.4vw,34px);font-weight:900;max-width:20ch;margin:0 auto 10px;text-shadow:0 2px 18px rgba(10,10,10,.18)}
+  body[dir="ltr"] .hero .pos{font-weight:700}
+  .hero .sub{color:rgba(255,255,255,.92);font-size:17px;max-width:44ch;margin:0 auto 30px}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:15px 30px;border-radius:999px;transition:transform .18s,box-shadow .18s;border:0;cursor:pointer;font-family:inherit}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(10,10,10,.25)}
+  .btn.light{background:#fff;color:var(--ink)}
+  .btn.ghost{background:none;border:1.5px solid var(--ink);color:var(--ink)}
+
+  /* sections */
+  .alt{background:var(--fog)}
+  h2.title{font-size:clamp(26px,4vw,40px);margin-bottom:18px}
+  .grid{display:grid;gap:22px;margin-top:44px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--paper);border:1px solid var(--fog);border-radius:16px;padding:28px;transition:transform .2s,box-shadow .2s}
+  .alt .card{background:var(--paper)}
+  .card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(10,10,10,.08)}
+  .card h3{font-size:20px;margin-bottom:10px}
+  .card p{color:var(--slate);font-size:15px}
+  .work-thumb{aspect-ratio:16/10;border-radius:12px;background:var(--fog);display:flex;align-items:center;justify-content:center;color:var(--slate);font-size:13px;margin-bottom:16px;border:1px dashed #d5d5db}
+  .quote{background:var(--paper);border:1px solid var(--fog);border-radius:16px;padding:30px}
+  .quote p{font-size:17px;margin-bottom:16px}
+  .quote .who{color:var(--slate);font-size:14px;font-weight:700}
+  .clients{display:flex;flex-wrap:wrap;gap:18px;margin-top:36px;align-items:center}
+  .client-slot{width:132px;height:56px;border:1px dashed #d5d5db;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--slate);font-size:12px}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:44px;align-items:start}
+  .reach{display:flex;flex-direction:column;gap:14px}
+  .reach a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-size:17px;font-weight:700;border:1px solid var(--fog);border-radius:12px;padding:16px 18px;transition:border-color .2s,transform .18s}
+  .reach a:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .reach .ico{width:26px;text-align:center}
+  form{display:flex;flex-direction:column;gap:14px}
+  form input,form textarea{font-family:inherit;font-size:15px;padding:14px 16px;border:1px solid #dcdce1;border-radius:12px;background:var(--paper);color:var(--ink);width:100%}
+  form input:focus,form textarea:focus{outline:none;border-color:var(--blue)}
+  form textarea{min-height:120px;resize:vertical}
+  .formnote{font-size:12px;color:var(--slate)}
+
+  footer{background:var(--ink);color:#fff;padding:48px 24px;text-align:center}
+  footer .wm{font-family:'Poppins',sans-serif;letter-spacing:.18em;font-weight:500;font-size:15px;margin-bottom:10px}
+  footer a{color:#fff;opacity:.85;text-decoration:none}
+  footer .fine{color:rgba(255,255,255,.5);font-size:13px;margin-top:14px}
+
+  @media(max-width:760px){
+    section{padding:64px 20px}
+    .g3,.g2,.contact-grid{grid-template-columns:1fr}
+    .nav-links{position:fixed;inset:0 0 auto 0;top:60px;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:10px 24px;border-bottom:1px solid var(--fog);display:none}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:12px 0;width:100%;border-bottom:1px solid var(--fog)}
+    .menu-btn{display:block}
+    .lang{margin:12px 0}
+  }
+</style>
 </head>
-<body>
-  <main class="card">
-    <div class="logo">Story<span>Tailor</span></div>
-    <p class="tagline">Personalized story experiences, tailored to you.</p>
-    <p class="contact">Get in touch: <a href="mailto:yoavhalevy@gmail.com">yoavhalevy@gmail.com</a></p>
-    <p class="footer"><a href="./privacy.html">Privacy Policy</a></p>
-  </main>
+<body dir="rtl">
+
+<nav>
+  <div class="nav-in">
+    <a href="#top" class="wordmark">JÕAV HALEVY</a>
+    <div class="nav-links" id="navlinks">
+      <a href="#about" data-k="nav_about">עליי</a>
+      <a href="#services" data-k="nav_services">שירותים</a>
+      <a href="#work" data-k="nav_work">עבודות</a>
+      <a href="#contact" data-k="nav_contact">צור קשר</a>
+      <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
+    </div>
+    <button class="menu-btn" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img src="logo-gradient.jpg" alt="Jõav Halevy · StoryTailor logo" />
+  <div class="pos" data-k="hero_pos">חייט של סיפורים.</div>
+  <p class="sub" data-k="hero_sub">יוצר קונספטים וקופירייטר — מודד, גוזר ותופר את הרעיון למידות המדויקות שלך.</p>
+  <a href="#contact" class="btn light" data-k="hero_cta">בוא נדבר</a>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow" data-k="about_eyebrow">עליי</div>
+    <h2 class="title" data-k="about_title">דיוק עם ניצוץ</h2>
+    <p class="lead ph" data-k="about_body">[הביו שלך — יתווסף. כמה מילים על מי אתה, מה אתה עושה, ומה מייחד אותך כיוצר קונספטים וקופירייטר.]</p>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="eyebrow" data-k="serv_eyebrow">מה אני עושה</div>
+    <h2 class="title" data-k="serv_title">שירותים</h2>
+    <div class="grid g3">
+      <div class="card"><h3 data-k="serv1_t">קונספט קריאייטיב</h3><p class="ph" data-k="serv1_b">[תיאור השירות — יתווסף.]</p></div>
+      <div class="card"><h3 data-k="serv2_t">קופירייטינג</h3><p class="ph" data-k="serv2_b">[תיאור השירות — יתווסף.]</p></div>
+      <div class="card"><h3 data-k="serv3_t">נרטיב מותג</h3><p class="ph" data-k="serv3_b">[תיאור השירות — יתווסף.]</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="eyebrow" data-k="work_eyebrow">נבחרות</div>
+    <h2 class="title" data-k="work_title">עבודות</h2>
+    <div class="grid g2">
+      <div class="card"><div class="work-thumb" data-k="work_thumb">[תמונה]</div><h3 data-k="work1_t">שם פרויקט</h3><p class="ph" data-k="work1_b">[תיאור קצר של העבודה — יתווסף.]</p></div>
+      <div class="card"><div class="work-thumb" data-k="work_thumb2">[תמונה]</div><h3 data-k="work2_t">שם פרויקט</h3><p class="ph" data-k="work2_b">[תיאור קצר של העבודה — יתווסף.]</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="voices" class="alt">
+  <div class="wrap">
+    <div class="eyebrow" data-k="test_eyebrow">אמרו עליי</div>
+    <h2 class="title" data-k="test_title">המלצות</h2>
+    <div class="grid g2">
+      <div class="quote"><p class="ph" data-k="test1_q">"[ציטוט המלצה — יתווסף.]"</p><div class="who ph" data-k="test1_w">[שם · תפקיד]</div></div>
+      <div class="quote"><p class="ph" data-k="test2_q">"[ציטוט המלצה — יתווסף.]"</p><div class="who ph" data-k="test2_w">[שם · תפקיד]</div></div>
+    </div>
+    <div class="clients">
+      <div class="client-slot" data-k="client_slot">[לוגו לקוח]</div>
+      <div class="client-slot" data-k="client_slot2">[לוגו לקוח]</div>
+      <div class="client-slot" data-k="client_slot3">[לוגו לקוח]</div>
+      <div class="client-slot" data-k="client_slot4">[לוגו לקוח]</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="eyebrow" data-k="contact_eyebrow">בוא נתפור משהו</div>
+    <h2 class="title" data-k="contact_title">צור קשר</h2>
+    <p class="lead" data-k="contact_lead">יש רעיון, פרויקט או בריף? כתוב לי — אחזור אליך.</p>
+    <div class="contact-grid">
+      <div class="reach">
+        <a href="https://wa.me/972000000000" id="waLink"><span class="ico">🟢</span><span data-k="reach_wa">וואטסאפ · [מספר יתווסף]</span></a>
+        <a href="mailto:yoavhalevy@gmail.com"><span class="ico">✉️</span><span>yoavhalevy@gmail.com</span></a>
+      </div>
+      <form action="https://formspree.io/f/REPLACE_ID" method="POST">
+        <input type="text" name="name" placeholder="שם" required data-kp="f_name" />
+        <input type="email" name="email" placeholder="אימייל" required data-kp="f_email" />
+        <textarea name="message" placeholder="ספר לי מה בראש" required data-kp="f_msg"></textarea>
+        <button type="submit" class="btn" data-k="f_send">שליחה</button>
+        <span class="formnote" data-k="f_note">* הטופס יתחבר ל-Formspree (חשבון חינמי) לפני העלייה לאוויר.</span>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wm">JÕAV HALEVY</div>
+  <div><a href="mailto:yoavhalevy@gmail.com">yoavhalevy@gmail.com</a></div>
+  <div class="fine">StoryTailor · Creative Concepts &amp; Copywriting · © 2026</div>
+</footer>
+
+<script>
+const T = {
+  he:{
+    nav_about:"עליי",nav_services:"שירותים",nav_work:"עבודות",nav_contact:"צור קשר",
+    hero_pos:"חייט של סיפורים.",
+    hero_sub:"יוצר קונספטים וקופירייטר — מודד, גוזר ותופר את הרעיון למידות המדויקות שלך.",
+    hero_cta:"בוא נדבר",
+    about_eyebrow:"עליי",about_title:"דיוק עם ניצוץ",
+    about_body:"[הביו שלך — יתווסף. כמה מילים על מי אתה, מה אתה עושה, ומה מייחד אותך כיוצר קונספטים וקופירייטר.]",
+    serv_eyebrow:"מה אני עושה",serv_title:"שירותים",
+    serv1_t:"קונספט קריאייטיב",serv1_b:"[תיאור השירות — יתווסף.]",
+    serv2_t:"קופירייטינג",serv2_b:"[תיאור השירות — יתווסף.]",
+    serv3_t:"נרטיב מותג",serv3_b:"[תיאור השירות — יתווסף.]",
+    work_eyebrow:"נבחרות",work_title:"עבודות",work_thumb:"[תמונה]",work_thumb2:"[תמונה]",
+    work1_t:"שם פרויקט",work1_b:"[תיאור קצר של העבודה — יתווסף.]",
+    work2_t:"שם פרויקט",work2_b:"[תיאור קצר של העבודה — יתווסף.]",
+    test_eyebrow:"אמרו עליי",test_title:"המלצות",
+    test1_q:"\"[ציטוט המלצה — יתווסף.]\"",test1_w:"[שם · תפקיד]",
+    test2_q:"\"[ציטוט המלצה — יתווסף.]\"",test2_w:"[שם · תפקיד]",
+    client_slot:"[לוגו לקוח]",client_slot2:"[לוגו לקוח]",client_slot3:"[לוגו לקוח]",client_slot4:"[לוגו לקוח]",
+    contact_eyebrow:"בוא נתפור משהו",contact_title:"צור קשר",
+    contact_lead:"יש רעיון, פרויקט או בריף? כתוב לי — אחזור אליך.",
+    reach_wa:"וואטסאפ · [מספר יתווסף]",
+    f_send:"שליחה",f_note:"* הטופס יתחבר ל-Formspree (חשבון חינמי) לפני העלייה לאוויר.",
+    f_name:"שם",f_email:"אימייל",f_msg:"ספר לי מה בראש"
+  },
+  en:{
+    nav_about:"About",nav_services:"Services",nav_work:"Work",nav_contact:"Contact",
+    hero_pos:"A tailor of stories.",
+    hero_sub:"Creative concepts & copywriting — I measure, cut and tailor the idea to your exact fit.",
+    hero_cta:"Let's talk",
+    about_eyebrow:"About",about_title:"Precision with a spark",
+    about_body:"[Your bio — to be added. A few words on who you are, what you do, and what sets you apart as a creative concepts writer.]",
+    serv_eyebrow:"What I do",serv_title:"Services",
+    serv1_t:"Creative Concept",serv1_b:"[Service description — to be added.]",
+    serv2_t:"Copywriting",serv2_b:"[Service description — to be added.]",
+    serv3_t:"Brand Narrative",serv3_b:"[Service description — to be added.]",
+    work_eyebrow:"Selected",work_title:"Work",work_thumb:"[image]",work_thumb2:"[image]",
+    work1_t:"Project name",work1_b:"[Short project description — to be added.]",
+    work2_t:"Project name",work2_b:"[Short project description — to be added.]",
+    test_eyebrow:"Kind words",test_title:"Testimonials",
+    test1_q:"\"[Testimonial quote — to be added.]\"",test1_w:"[Name · Role]",
+    test2_q:"\"[Testimonial quote — to be added.]\"",test2_w:"[Name · Role]",
+    client_slot:"[client logo]",client_slot2:"[client logo]",client_slot3:"[client logo]",client_slot4:"[client logo]",
+    contact_eyebrow:"Let's tailor something",contact_title:"Contact",
+    contact_lead:"Have an idea, a project or a brief? Write to me — I'll get back to you.",
+    reach_wa:"WhatsApp · [number to be added]",
+    f_send:"Send",f_note:"* The form will connect to Formspree (free account) before going live.",
+    f_name:"Name",f_email:"Email",f_msg:"Tell me what's on your mind"
+  }
+};
+let lang="he";
+function toggleLang(){
+  lang = lang==="he" ? "en" : "he";
+  const d = T[lang];
+  document.querySelectorAll("[data-k]").forEach(el=>{ if(d[el.dataset.k]!==undefined) el.textContent = d[el.dataset.k]; });
+  document.querySelectorAll("[data-kp]").forEach(el=>{ if(d[el.dataset.kp]!==undefined) el.placeholder = d[el.dataset.kp]; });
+  document.body.setAttribute("dir", lang==="he"?"rtl":"ltr");
+  document.documentElement.setAttribute("lang", lang);
+  document.getElementById("langBtn").textContent = lang==="he" ? "EN" : "עב";
+  document.getElementById("navlinks").classList.remove("open");
+}
+</script>
 </body>
 </html>
